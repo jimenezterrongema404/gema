@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f0e8;
+  color: #1a2e44;
+}
+
+/* HEADER */
+.header {
+  background-color: #1a2e44;
+  text-align: center;
+  padding: 36px 20px;
+}
+
+.logo {
+  font-size: 4rem;
+  line-height: 1;
+}
+
+.nombre-empresa {
+  font-size: 2rem;
+  margin-top: 8px;
+  color: #f5a623;
+  letter-spacing: 1px;
+}
+
+.slogan {
+  font-size: 1rem;
+  color: #a0b8cc;
+  margin-top: 6px;
+  font-style: italic;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  padding: 20px 24px;
+  background-color: #243a52;
+}
+
+.nav-item {
+  text-align: center;
+  text-decoration: none;
+  color: #f5f0e8;
+}
+
+.nav-item img {
+  width: 160px;
+  height: 110px;
+  border-radius: 10px;
+  border: 3px solid #f5a623;
+  object-fit: cover;
+  display: block;
+}
+
+.nav-item span {
+  display: block;
+  margin-top: 6px;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.nav-item:hover span {
+  color: #f5a623;
+}
+
+/* INFO SECTION (index) */
+.info-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px 20px;
+}
+
+.card {
+  border-radius: 16px;
+  padding: 24px;
+  max-width: 400px;
+  width: 100%;
+}
+
+#mision { background-color: #f5a623; color: #1a2e44; }
+#vision { background-color: #1a2e44; color: #f5f0e8; }
+
+.card h2 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+.card p {
+  line-height: 1.6;
+}
+
+/* FORM SECTION */
+.form-section {
+  background-color: #243a52;
+  padding: 30px 20px;
+  text-align: center;
+  color: #f5f0e8;
+}
+
+.form-section h2 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+  padding: 10px 14px;
+  border: 2px solid #f5a623;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  background-color: #f5f0e8;
+  color: #1a2e44;
+}
+
+.formulario button {
+  padding: 12px;
+  background-color: #f5a623;
+  color: #1a2e44;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.formulario button:hover {
+  background-color: #d4891a;
+}
+
+.confirmacion {
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+/* FOOTER */
+footer {
+  background-color: #1a2e44;
+  text-align: center;
+  padding: 16px;
+  font-size: 0.85rem;
+  color: #a0b8cc;
+}

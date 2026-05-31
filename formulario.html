@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Formulario – Turbo Garage</title>
+  <link rel="stylesheet" href="turbo.css" />
+  <style>
+    /* Extra estilos para la página del formulario */
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .form-header {
+      background-color: #1a2e44;
+      text-align: center;
+      padding: 24px 16px;
+      border-bottom: 4px solid #f5a623;
+    }
+    .form-header .logo { font-size: 2.8rem; }
+    .form-header .nombre-empresa { font-size: 1.7rem; color: #f5a623; margin: 4px 0 2px; }
+    .form-header .slogan { font-size: 0.95rem; color: #a0b8cc; font-style: italic; }
+    .volver {
+      display: inline-block;
+      margin: 20px auto 0;
+      padding: 8px 20px;
+      background: transparent;
+      color: #f5a623;
+      border: 2px solid #f5a623;
+      border-radius: 20px;
+      font-size: 0.88rem;
+      text-decoration: none;
+      transition: background 0.2s, color 0.2s;
+    }
+    .volver:hover { background: #f5a623; color: #1a2e44; font-weight: bold; }
+  </style>
+</head>
+<body>
+
+  <div class="form-header">
+    <div class="logo">🏎️</div>
+    <h1 class="nombre-empresa">Turbo Garage</h1>
+    <p class="slogan">El auto perfecto está a un clic de distancia</p>
+  </div>
+
+  <section class="form-section" id="formulario">
+    <h2>🛒 Formulario de Compra / Venta</h2>
+    <div class="formulario">
+
+      <input type="text"  id="nombre"   placeholder="Tu nombre completo" />
+      <input type="email" id="correo"   placeholder="Tu correo electrónico" />
+      <input type="tel"   id="telefono" placeholder="Teléfono" />
+      <input type="text"  id="auto"     placeholder="Auto de interés o auto a vender" />
+
+      <select id="operacion">
+        <option value="">¿Qué deseas hacer?</option>
+        <option value="comprar">Comprar un auto</option>
+        <option value="vender">Vender mi auto</option>
+      </select>
+
+      <textarea id="mensaje" placeholder="Cuéntanos más sobre lo que buscas..." rows="4"></textarea>
+
+      <button onclick="enviarFormulario()">Enviar solicitud 🚀</button>
+
+      <p id="confirmacion" class="confirmacion"></p>
+
+      <a href="index.html" class="volver">← Volver al inicio</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2024 Turbo Garage — Todos los derechos reservados</p>
+  </footer>
+
+  <script>
+    function enviarFormulario() {
+      var nombre    = document.getElementById('nombre').value;
+      var correo    = document.getElementById('correo').value;
+      var operacion = document.getElementById('operacion').value;
+      var msg       = document.getElementById('confirmacion');
+
+      if (nombre === '' || correo === '' || operacion === '') {
+        msg.style.color = '#d4891a';
+        msg.textContent = 'Por favor completa tu nombre, correo y tipo de operación.';
+        return;
+      }
+
+      msg.style.color = '#3a7d1e';
+      msg.textContent = '¡Gracias, ' + nombre + '! Te contactaremos pronto 😊';
+
+      document.getElementById('nombre').value    = '';
+      document.getElementById('correo').value    = '';
+      document.getElementById('telefono').value  = '';
+      document.getElementById('auto').value      = '';
+      document.getElementById('operacion').value = '';
+      document.getElementById('mensaje').value   = '';
+    }
+  </script>
+
+</body>
+</html>

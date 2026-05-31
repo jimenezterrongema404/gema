@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Eléctricos – Turbo Garage</title>
+  <style>
+    :root {
+      --naranja:     #f5a623;
+      --naranja-osc: #d4891a;
+      --navy:        #1a2e44;
+      --navy-med:    #243a52;
+      --crema:       #f5f0e8;
+      --gris-cl:     #f0ebe0;
+      --gris-txt:    #333;
+      --blanco:      #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Georgia, serif; background: var(--gris-cl); color: var(--gris-txt); }
+
+    .header {
+      background: var(--navy);
+      text-align: center;
+      padding: 24px 16px 16px;
+      border-bottom: 4px solid var(--naranja);
+    }
+    .logo { font-size: 2.8rem; }
+    .nombre-empresa { font-size: 1.7rem; color: var(--naranja); margin: 4px 0 2px; }
+    .slogan { font-size: 0.95rem; color: #a0b8cc; font-style: italic; }
+
+    .navbar {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      background: var(--navy-med);
+      padding: 14px 16px;
+    }
+    .nav-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-decoration: none;
+      color: var(--crema);
+      font-size: 0.85rem;
+      font-weight: bold;
+      gap: 6px;
+      transition: transform 0.2s;
+    }
+    .nav-item:hover { transform: translateY(-3px); color: var(--naranja); }
+    .nav-item img {
+      width: 120px; height: 78px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 2px solid var(--naranja);
+    }
+
+    .titulo-seccion {
+      text-align: center;
+      padding: 32px 16px 8px;
+      font-size: 1.7rem;
+      color: var(--navy);
+    }
+    .subtitulo {
+      text-align: center;
+      color: var(--naranja-osc);
+      font-style: italic;
+      margin-bottom: 28px;
+      font-size: 0.95rem;
+    }
+
+    .autos-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 24px;
+      padding: 0 20px 40px;
+    }
+
+    .auto-card {
+      background: var(--blanco);
+      border: 2px solid var(--naranja);
+      border-radius: 16px;
+      width: 290px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(26,46,68,0.12);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .auto-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(26,46,68,0.22);
+    }
+    .auto-card img { width: 100%; height: 180px; object-fit: cover; }
+
+    .auto-info { padding: 16px; }
+    .auto-info h3 { color: var(--navy); font-size: 1.15rem; margin-bottom: 8px; }
+    .auto-info .precio { font-size: 1.1rem; font-weight: bold; color: var(--naranja-osc); margin-bottom: 10px; }
+
+    .specs { list-style: none; font-size: 0.88rem; line-height: 1.8; }
+    .specs li::before { content: "› "; color: var(--naranja); }
+
+    .btn-contacto {
+      display: block;
+      margin: 14px auto 0;
+      padding: 10px 24px;
+      background: var(--navy);
+      color: var(--crema);
+      border: none;
+      border-radius: 24px;
+      font-size: 0.9rem;
+      cursor: pointer;
+      text-decoration: none;
+      text-align: center;
+      transition: background 0.2s;
+    }
+    .btn-contacto:hover { background: var(--naranja); color: var(--navy); font-weight: bold; }
+
+    footer {
+      background: var(--navy);
+      text-align: center;
+      padding: 16px;
+      font-size: 0.85rem;
+      color: #a0b8cc;
+      border-top: 3px solid var(--naranja);
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="logo">🏎️</div>
+    <h1 class="nombre-empresa">Turbo Garage</h1>
+    <p class="slogan">El auto perfecto está a un clic de distancia</p>
+  </header>
+
+  <nav class="navbar">
+    <a href="sedanes.html" class="nav-item"><img src="mazda6.webp" alt="Sedanes"/><span>Sedanes</span></a>
+    <a href="suvs.html" class="nav-item"><img src="tucson.webp" alt="SUVs"/><span>SUVs</span></a>
+    <a href="deportivos.html" class="nav-item"><img src="cayman.webp" alt="Deportivos"/><span>Deportivos</span></a>
+    <a href="electricos.html" class="nav-item"><img src="awd.webp" alt="Eléctricos"/><span>Eléctricos</span></a>
+  </nav>
+
+  <h2 class="titulo-seccion">⚡ Eléctricos</h2>
+  <p class="subtitulo">Potencia limpia, tecnología del futuro, hoy</p>
+
+  <div class="autos-grid">
+
+    <div class="auto-card">
+      <img src="r1s.webp" alt="Rivian R1S"/>
+      <div class="auto-info">
+        <h3>Rivian R1S 2024</h3>
+        <p class="precio">$1,280,000 MXN</p>
+        <ul class="specs">
+          <li>Motor: Quad-Motor eléctrico</li>
+          <li>Potencia: 835 HP</li>
+          <li>Autonomía: 515 km</li>
+          <li>0–100 km/h: 3.0 seg</li>
+          <li>Batería: 135 kWh</li>
+          <li>Off-road Air Suspension</li>
+        </ul>
+        <a href="formulario.html" class="btn-contacto">Solicitar info 🚀</a>
+      </div>
+    </div>
+
+    <div class="auto-card">
+      <img src="awd.webp" alt="Hyundai Ioniq 6"/>
+      <div class="auto-info">
+        <h3>Hyundai Ioniq 6 AWD 2024</h3>
+        <p class="precio">$720,000 MXN</p>
+        <ul class="specs">
+          <li>Motor: Dual eléctrico</li>
+          <li>Potencia: 320 HP</li>
+          <li>Autonomía: 614 km</li>
+          <li>0–100 km/h: 5.1 seg</li>
+          <li>Carga 800V ultra-rápida</li>
+          <li>10–80% en 18 minutos</li>
+        </ul>
+        <a href="formulario.html" class="btn-contacto">Solicitar info 🚀</a>
+      </div>
+    </div>
+
+    <div class="auto-card">
+      <img src="m50.webp" alt="BMW i4"/>
+      <div class="auto-info">
+        <h3>BMW i4 M50 2024</h3>
+        <p class="precio">$1,050,000 MXN</p>
+        <ul class="specs">
+          <li>Motor: Dual eléctrico M</li>
+          <li>Potencia: 536 HP</li>
+          <li>Autonomía: 510 km</li>
+          <li>0–100 km/h: 3.9 seg</li>
+          <li>Batería: 83.9 kWh</li>
+          <li>BMW iDrive 8 + Head-Up HUD</li>
+        </ul>
+        <a href="formulario.html" class="btn-contacto">Solicitar info 🚀</a>
+      </div>
+    </div>
+
+    <div class="auto-card">
+      <img src="id4.webp" alt="Volkswagen ID.4"/>
+      <div class="auto-info">
+        <h3>Volkswagen ID.4 Pro 2024</h3>
+        <p class="precio">$680,000 MXN</p>
+        <ul class="specs">
+          <li>Motor: Eléctrico trasero</li>
+          <li>Potencia: 201 HP</li>
+          <li>Autonomía: 522 km</li>
+          <li>0–100 km/h: 8.5 seg</li>
+          <li>Batería: 77 kWh</li>
+          <li>Carga rápida 135 kW DC</li>
+        </ul>
+        <a href="formulario.html" class="btn-contacto">Solicitar info 🚀</a>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>© 2024 Turbo Garage — Todos los derechos reservados</p>
+  </footer>
+</body>
+</html>

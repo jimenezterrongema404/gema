@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Deportivos – Turbo Garage</title>
+  <style>
+    :root {
+      --naranja:     #f5a623;
+      --naranja-osc: #d4891a;
+      --navy:        #1a2e44;
+      --navy-med:    #243a52;
+      --crema:       #f5f0e8;
+      --gris-cl:     #f0ebe0;
+      --gris-txt:    #333;
+      --blanco:      #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Georgia, serif; background: var(--gris-cl); color: var(--gris-txt); }
+
+    .header {
+      background: var(--navy);
+      text-align: center;
+      padding: 24px 16px 16px;
+      border-bottom: 4px solid var(--naranja);
+    }
+    .logo { font-size: 2.8rem; }
+    .nombre-empresa { font-size: 1.7rem; color: var(--naranja); margin: 4px 0 2px; }
+    .slogan { font-size: 0.95rem; color: #a0b8cc; font-style: italic; }
+
+    .navbar {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      background: var(--navy-med);
+      padding: 14px 16px;
+    }
+    .nav-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-decoration: none;
+      color: var(--crema);
+      font-size: 0.85rem;
+      font-weight: bold;
+      gap: 6px;
+      transition: transform 0.2s;
+    }
+    .nav-item:hover { transform: translateY(-3px); color: var(--naranja); }
+    .nav-item img {
+      width: 120px; height: 78px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 2px solid var(--naranja);
+    }
+
+    .titulo-seccion {
+      text-align: center;
+      padding: 32px 16px 8px;
+      font-size: 1.7rem;
+      color: var(--navy);
+    }
+    .subtitulo {
+      text-align: center;
+      color: var(--naranja-osc);
+      font-style: italic;
+      margin-bottom: 28px;
+      font-size: 0.95rem;
+    }
+
+    .autos-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 24px;
+      padding: 0 20px 40px;
+    }
+
+    .auto-card {
+      background: var(--blanco);
+      border: 2px solid var(--naranja);
+      border-radius: 16px;
+      width: 290px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(26,46,68,0.12);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .auto-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(26,46,68,0.22);
+    }
+    .auto-card img { width: 100%; height: 180px; object-fit: cover; }
+
+    .auto-info { padding: 16px; }
+    .auto-info h3 { color: var(--navy); font-size: 1.15rem; margin-bottom: 8px; }
+    .auto-info .precio { font-size: 1.1rem; font-weight: bold; color: var(--naranja-osc); margin-bottom: 10px; }
+
+    .specs { list-style: none; font-size: 0.88rem; line-height: 1.8; }
+    .specs li::before { content: "› "; color: var(--naranja); }
+
+    .btn-contacto {
+      display: block;
+      margin: 14px auto 0;
+      padding: 10px 24px;
+      background: var(--navy);
+      color: var(--crema);
+      border: none;
+      border-radius: 24px;
+      font-size: 0.9rem;
+      cursor: pointer;
+      text-decoration: none;
+      text-align: center;
+      transition: background 0.2s;
+    }
+    .btn-contacto:hover { background: var(--naranja); color: var(--navy); font-weight: bold; }
+
+    footer {
+      background: var(--navy);
+      text-align: center;
+      padding: 16px;
+      font-size: 0.85rem;
+      color: #a0b8cc;
+      border-top: 3px solid var(--naranja);
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="logo">🏎️</div>
+    <h1 class="nombre-empresa">Turbo Garage</h1>
+    <p class="slogan">El auto perfecto está a un clic de distancia</p>
+  </header>
+
+  <nav class="navbar">
+    <a href="sedanes.html" class="nav-item"><img src="mazda6.webp" alt="Sedanes"/><span>Sedanes</span></a>
+    <a href="suvs.html" class="nav-item"><img src="tucson.webp" alt="SUVs"/><span>SUVs</span></a>
+    <a href="deportivos.html" class="nav-item"><img src="cayman.webp" alt="Deportivos"/><span>Deportivos</span></a>
+    <a href="electricos.html" class="nav-item"><img src="awd.webp" alt="Eléctricos"/><span>Eléctricos</span></a>
+  </nav>
+
+  <h2 class="titulo-seccion">🏁 Deportivos</h2>
+  <p class="subtitulo">Adrenalina pura, diseño que detiene miradas</p>
+
+  <div class="autos-grid">
+
+    <div class="auto-card">
+      <img src="cayman.webp" alt="Porsche 718 Cayman"/>
+      <div class="auto-info">
+        <h3>Porsche 718 Cayman 2024</h3>
+        <p class="precio">$1,450,000 MXN</p>
+        <ul class="specs">
+          <li>Motor: 2.0L Turbo Bóxer</li>
+          <li>Potencia: 300 HP</li>
+          <li>Transmisión: PDK 7 vel.</li>
+          <li>0–100 km/h: 5.1 seg</li>
+          <li>Tracción trasera</li>
+          <li>Sport Chrono Package</li>
+        </ul>
+        <a href="formulario.html" class="btn-contacto">Solicitar info 🚀</a>
+      </div>
+    </div>
+
+    <div class="auto-card">
+      <img src="gta.webp" alt="Alfa Romeo Giulia GTA"/>
+      <div class="auto-info">
+        <h3>Alfa Romeo Giulia GTA 2024</h3>
+        <p class="precio">$980,000 MXN</p>
+        <ul class="specs">
+          <li>Motor: 2.9L V6 Bi-Turbo</li>
+          <li>Potencia: 510 HP</li>
+          <li>Transmisión: ZF 8 vel.</li>
+          <li>0–100 km/h: 3.9 seg</li>
+          <li>Fibra de carbono exterior</li>
+          <li>Modo Race DNA</li>
+        </ul>
+        <a href="formulario.html" class="btn-contacto">Solicitar info 🚀</a>
+      </div>
+    </div>
+
+    <div class="auto-card">
+      <img src="supra.webp" alt="Toyota GR Supra"/>
+      <div class="auto-info">
+        <h3>Toyota GR Supra 3.0 2024</h3>
+        <p class="precio">$1,120,000 MXN</p>
+        <ul class="specs">
+          <li>Motor: 3.0L Turbo 6 cil.</li>
+          <li>Potencia: 382 HP</li>
+          <li>Transmisión: Automática 8 vel.</li>
+          <li>0–100 km/h: 3.9 seg</li>
+          <li>Diferencial activo trasero</li>
+          <li>Modo Sport+ adaptativo</li>
+        </ul>
+        <a href="formulario.html" class="btn-contacto">Solicitar info 🚀</a>
+      </div>
+    </div>
+
+    <div class="auto-card">
+      <img src="camaross.webp" alt="Chevrolet Camaro SS"/>
+      <div class="auto-info">
+        <h3>Chevrolet Camaro SS 2024</h3>
+        <p class="precio">$890,000 MXN</p>
+        <ul class="specs">
+          <li>Motor: 6.2L V8</li>
+          <li>Potencia: 455 HP</li>
+          <li>Transmisión: Manual 6 vel.</li>
+          <li>0–100 km/h: 4.0 seg</li>
+          <li>Escape activo Borla</li>
+          <li>Brembo frenos de alto desempeño</li>
+        </ul>
+        <a href="formulario.html" class="btn-contacto">Solicitar info 🚀</a>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>© 2024 Turbo Garage — Todos los derechos reservados</p>
+  </footer>
+</body>
+</html>
